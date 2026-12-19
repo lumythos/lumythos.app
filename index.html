@@ -54,9 +54,17 @@
   .num{font-size:clamp(30px,5vw,48px); font-weight:200; font-variant-numeric:tabular-nums; color:#fff}
   .lab{font-size:11px; letter-spacing:.3em; color:var(--muted); text-transform:uppercase; margin-top:6px}
   .soon{margin-top:48px; text-wrap:balance; letter-spacing:.3em; font-size:13px; color:var(--muted); text-transform:uppercase; font-family:var(--sans)}
-  .contact{display:inline-block; margin-top:44px; padding:12px 26px; border:1px solid #ffffff2e; border-radius:999px;
+  .cta{margin-top:44px; display:flex; flex-wrap:wrap; gap:14px; justify-content:center}
+  .contact{display:inline-block; padding:12px 26px; border:1px solid #ffffff2e; border-radius:999px;
            color:var(--ink); text-decoration:none; font-family:var(--sans); font-size:14px; letter-spacing:.08em; transition:background .3s, border-color .3s}
   .contact:hover,.contact:focus-visible{background:#ffffff12; border-color:var(--gold); outline:none}
+  .contact.join{background:var(--gold); border-color:var(--gold); color:var(--bg); font-weight:600}
+  .contact.join:hover,.contact.join:focus-visible{background:#ffd08f; outline:2px solid var(--ink); outline-offset:2px}
+  .fine{margin-top:12px; font-family:var(--sans); font-size:13px !important; line-height:1.6 !important; color:var(--muted) !important}
+  .fine a{color:inherit; text-underline-offset:3px}
+  #waitlist [data-form]{background:transparent !important}
+  #waitlist .mastfoot p, #waitlist .mastfoot a{color:var(--muted) !important; font-family:var(--sans)}
+  #waitlist .emailoctopus-success-message, #waitlist .emailoctopus-error-message{color:var(--ink) !important; font-family:var(--sans)}
   main{position:relative; max-width:640px; margin:0 auto; padding:0 24px}
   section{margin-top:72px}
   h2{font-family:var(--sans); font-weight:400; font-size:13px; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); margin-bottom:16px}
@@ -67,6 +75,7 @@
   footer a{color:inherit; text-underline-offset:3px}
   footer a:hover,footer a:focus-visible{color:var(--gold)}
   @media (prefers-reduced-motion: reduce){ .orb,.stars,.mark{animation:none} }
+  @media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
 </style>
 </head>
 <body>
@@ -89,20 +98,30 @@
     </div>
     <p id="soon" class="soon">Something luminous is on its way</p>
 
-    <a class="contact" href="mailto:hello@lumythos.app">hello@lumythos.app</a>
+    <div class="cta">
+      <a class="contact join" href="#waitlist">Join the waitlist</a>
+      <a class="contact" href="mailto:hello@lumythos.app">hello@lumythos.app</a>
+    </div>
   </header>
 
   <main>
     <section>
       <h2>About the studio</h2>
       <p>Lumythos Studio Inc. is an independent app studio in Saskatoon, Saskatchewan, Canada. We design and build apps for iPhone and Apple Watch, with Android to follow.</p>
-      <p>We make a few apps, carefully: simple to use, quick to open, and built to keep your information on your own devices wherever we can.</p>
+      <p>We make a few apps, carefully: simple to use, quick to open, and built to keep your information on your own devices by default.</p>
     </section>
 
     <section>
       <h2>Vilpa, our first app</h2>
       <p>Vilpa helps you notice and track the short bursts of activity in your day. Climb the stairs briskly, carry the groceries up a hill, or walk on an under-desk treadmill, and Vilpa shows whether the effort was vigorous, moderate or light, using the intensity levels set out in published exercise guidelines.</p>
       <p class="note">In development for iPhone and Apple Watch. Coming in 2027.</p>
+    </section>
+
+    <section id="waitlist">
+      <h2>Join the Vilpa waitlist</h2>
+      <p>Be among the first to try Vilpa on iPhone and Apple Watch. We'll email you when testing opens and when it launches.</p>
+      <script async src="https://eocampaign1.com/form/6e99b0e8-fbe2-11f1-b492-e791a2abd4f1.js" data-form="6e99b0e8-fbe2-11f1-b492-e791a2abd4f1"></script>
+      <p class="fine">By joining, you agree to receive emails about Vilpa from Lumythos Studio Inc. You can unsubscribe at any time. Our mailing address and contact details are in our <a href="privacy.html">privacy policy</a>.</p>
     </section>
   </main>
 
